@@ -1,0 +1,16 @@
+# Python 3.9 compatible; install in an isolated environment.
+tensorflow==2.15.1
+grpcio==1.68.1
+# Apple Silicon acceleration; omitted automatically on other platforms.
+tensorflow-metal==1.2.0; sys_platform == "darwin" and platform_machine == "arm64"
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.9.4
+seaborn==0.13.2
+scikit-learn==1.5.2
+Pillow==11.0.0
+opencv-python-headless==4.10.0.84
+streamlit==1.41.1
+urllib3==1.26.20
+PyYAML==6.0.2
+pytest==8.3.4
